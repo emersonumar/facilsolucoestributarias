@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=606a7807">
+<link rel="stylesheet" href="assets/site.css?v=3623e4d3">
 <link rel="icon" href="assets/icone.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "name": "Fácil Soluções Tributárias", "alternateName": "Fácil Contabilidade", "slogan": "Contabilidade estratégica. Eficiência fiscal.", "url": "https://facilsolucoestributarias.com.br/", "logo": "https://facilsolucoestributarias.com.br/assets/logo-fst.png", "image": "https://facilsolucoestributarias.com.br/assets/logo-fst.png", "telephone": "+55-67-3043-7009", "priceRange": "$$", "foundingDate": "2010-05-10", "address": {"@type": "PostalAddress", "streetAddress": "Rua das Paineiras, 898 - Vila Gomes", "addressLocality": "Campo Grande", "addressRegion": "MS", "postalCode": "79022-110", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": -20.4458874, "longitude": -54.603648}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:30"}], "hasMap": "https://maps.google.com/?cid=9930563985211180548", "sameAs": ["https://maps.google.com/?cid=9930563985211180548", "https://www.instagram.com/facilcontabilidade2010/"], "areaServed": "Campo Grande - MS"}</script>
 </head>
@@ -353,7 +353,10 @@
 
 <section class="about" id="sobre">
   <div class="wrap">
-    <div class="visual reveal">
+    <div class="visual reveal" id="vbox">
+      <span class="v-orb o1" aria-hidden="true"></span><span class="v-orb o2" aria-hidden="true"></span><span class="v-orb o3" aria-hidden="true"></span>
+      <span class="v-ano" aria-hidden="true">2010</span>
+      <span class="v-luz" aria-hidden="true"></span>
       <small class="v-marca">Fácil Soluções Tributárias</small>
       <b>Desde 2010</b>
       <strong class="v-frase">Transformando conhecimento tributário em vantagem competitiva.</strong>
@@ -486,6 +489,9 @@ const bg=document.getElementById('burger'),mn=document.getElementById('menu');
 bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
 mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.remove('open');bg.setAttribute('aria-expanded','false')}));
 document.querySelector('#login>button').addEventListener('click',e=>e.currentTarget.parentElement.classList.toggle('open'));
+(function(){const v=document.getElementById('vbox');if(!v||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover: hover)').matches)return;
+v.addEventListener('pointermove',e=>{const r=v.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;v.style.setProperty('--mx',(x*100)+'%');v.style.setProperty('--my',(y*100)+'%');v.style.transform=`perspective(1100px) rotateY(${(x-.5)*6}deg) rotateX(${(.5-y)*6}deg)`});
+v.addEventListener('pointerleave',()=>{v.style.transform=''})})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=((i%4)*.07)+'s';io.observe(el)});
 </script>
