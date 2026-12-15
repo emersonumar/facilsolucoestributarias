@@ -209,7 +209,7 @@ section{padding:96px 0}
 @media (max-width:1024px){.about .visual{min-height:420px}.v-ano{font-size:130px}}
 @media (max-width:640px){.about .visual{padding:34px 26px;min-height:400px}.about .visual b{font-size:50px}.v-ano{font-size:96px;top:auto;bottom:118px}}
 @media (prefers-reduced-motion:reduce){.about .visual::before,.v-orb,.v-ano,.about .visual b,.v-marca::before{animation:none}.js .about .visual *{opacity:1!important;transform:none!important}}
-.about h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin:12px 0 20px}
+.about h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin:0 0 20px}
 .about p{color:var(--muted);margin-bottom:16px}
 .about p.slogan{color:var(--green);font-family:Montserrat;font-weight:700;font-size:17px;margin:22px 0 28px}
 .about ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 32px}
