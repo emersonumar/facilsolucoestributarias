@@ -188,7 +188,7 @@ section{padding:96px 0}
 .v-orb.o2{width:220px;height:220px;background:#2f7a3f;bottom:-70px;left:-50px;animation:v-flutua 18s ease-in-out infinite reverse}
 .v-orb.o3{width:160px;height:160px;background:#bfe5ae;top:40%;left:45%;opacity:.18;animation:v-flutua 22s ease-in-out infinite}
 @keyframes v-flutua{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(-40px,30px) scale(1.12)}66%{transform:translate(30px,-25px) scale(.92)}}
-.v-ano{position:absolute;z-index:0;top:92px;right:-6px;font-family:Montserrat;font-weight:800;font-size:170px;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(191,229,174,.16);pointer-events:none;animation:v-deriva 16s ease-in-out infinite}
+.v-ano{position:absolute;z-index:0;top:66px;right:-6px;font-family:Montserrat;font-weight:800;font-size:150px;line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(191,229,174,.16);pointer-events:none;animation:v-deriva 16s ease-in-out infinite}
 @keyframes v-deriva{0%,100%{transform:translateY(0)}50%{transform:translateY(14px)}}
 .v-luz{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(380px circle at var(--mx,70%) var(--my,30%),rgba(191,229,174,.16),transparent 60%);transition:background .1s}
 .about .visual>*:not(.v-orb):not(.v-ano):not(.v-luz){position:relative;z-index:1}
